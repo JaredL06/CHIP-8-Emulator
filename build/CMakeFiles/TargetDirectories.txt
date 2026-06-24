@@ -1,0 +1,3 @@
+C:/Users/jared/Personal Projects/CPP_Projects/CHIP8-Emulator/build/CMakeFiles/CHIP8.dir
+C:/Users/jared/Personal Projects/CPP_Projects/CHIP8-Emulator/build/CMakeFiles/edit_cache.dir
+C:/Users/jared/Personal Projects/CPP_Projects/CHIP8-Emulator/build/CMakeFiles/rebuild_cache.dir

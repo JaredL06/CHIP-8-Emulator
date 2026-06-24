@@ -1,0 +1,9 @@
+Guess:
+Think of number between 1 and 63, click w if appears on screen
+
+Merlin:
+Remember order squares light up and how many times, Q W A S for relevant squares
+
+Pong:
+1 and Q for left paddle up/ down, 4 and R for right paddle up/ down
+
